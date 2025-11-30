@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩蛋解析 - 赛博朋克：边缘行者</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .easter-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .easter-card {
+            background: rgba(10, 10, 18, 0.6);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 200, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        .easter-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255, 0, 127, 0.2);
+        }
+        .easter-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(255, 0, 127, 0.3);
+        }
+        .easter-info {
+            padding: 1.5rem;
+        }
+        .easter-title {
+            color: #ff007f;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .easter-source {
+            color: #00c8ff;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px dashed rgba(255, 255, 255, 0.1);
+        }
+        @media (max-width: 768px) {
+            .easter-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo clickable" onclick="window.location.href='index.html'">EDGERUNNERS</div>
+        <div>
+            <a class="clickable" onclick="window.location.href='index.html'">返回首页</a>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="back-home clickable" onclick="window.location.href='index.html'">← 回到首页</div>
+        <h1 class="page-title">彩蛋解析</h1>
+        
+        <div class="easter-grid">
+            <!-- 彩蛋1：强尼·银手的手臂 -->
+            <div class="easter-card">
+                <img src="b/a18.jpg" alt="强尼·银手手臂" class="easter-img">
+                <div class="easter-info">
+                    <h3 class="easter-title">强尼·银手的义体手臂</h3>
+                    <p>大卫后期安装的金色义肢，与《赛博朋克2077》中强尼·银手的标志性手臂完全一致，暗示两者处于同一世界观。</p>
+                    <p class="easter-source">关联作品：《赛博朋克2077》游戏</p>
+                </div>
+            </div>
+            
+            <!-- 彩蛋2：荒坂塔的爆炸场景 -->
+            <div class="easter-card">
+                <img src="b/a19.jpg" alt="荒坂塔" class="easter-img">
+                <div class="easter-info">
+                    <h3 class="easter-title">荒坂塔的爆炸伏笔</h3>
+                    <p>剧中多次出现的荒坂塔全景，与《赛博朋克2077》中"夜曲OP.55 N.1"任务里的爆炸场景位置对应，暗示动画事件对游戏世界的影响。</p>
+                    <p class="easter-source">关联场景：游戏主线结局</p>
+                </div>
+            </div>
+            
+            <!-- 彩蛋3：V的公寓 -->
+            <div class="easter-card">
+                <img src="b/a20.jpg" alt="沃森区公寓" class="easter-img">
+                <div class="easter-info">
+                    <h3 class="easter-title">V的初始公寓</h3>
+                    <p>大卫早期居住的沃森区公寓楼，与游戏主角V在沃森区的初始公寓外观高度相似，甚至窗户布局都完全一致。</p>
+                    <p class="easter-source">关联地点：沃森区"维克托的诊所"附近</p>
+                </div>
+            </div>
+            
+            <!-- 彩蛋4：丽贝卡的武器 -->
+            <div class="easter-card">
+                <img src="b/a10.jpg.webp" alt="丽贝卡的枪" class="easter-img">
+                <div class="easter-info">
+                    <h3 class="easter-title">丽贝卡的"棒球棍"霰弹枪</h3>
+                    <p>丽贝卡使用的改装霰弹枪，在游戏中可通过任务获取同款武器（名称："棒球棍"），连弹道特效都完全一致。</p>
+                    <p class="easter-source">关联武器：《赛博朋克2077》"棒球棍"霰弹枪</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 赛博朋克：边缘行者粉丝站 - 非官方站点</p>
+        <p>彩蛋内容基于《赛博朋克2077》游戏与动画的联动细节整理</p>
+    </footer>
+</body>
+</html>

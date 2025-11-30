@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>义体改造 - 赛博朋克：边缘行者</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .cyberware-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .cyberware-item {
+            display: flex;
+            gap: 2rem;
+            background: rgba(10, 10, 18, 0.6);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(0, 200, 255, 0.3);
+        }
+        .cyberware-img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .cyberware-info {
+            flex: 1;
+        }
+        .cyberware-name {
+            color: #ff007f;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .cyberware-risk {
+            color: #ff4444;
+            margin-bottom: 1rem;
+        }
+        @media (max-width: 768px) {
+            .cyberware-item { flex-direction: column; }
+            .cyberware-img { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo clickable" onclick="window.location.href='index.html'">EDGERUNNERS</div>
+        <div><a class="clickable" onclick="window.location.href='index.html'">返回首页</a></div>
+    </nav>
+
+    <div class="page-container">
+        <div class="back-home clickable" onclick="window.location.href='index.html'">← 回到首页</div>
+        <h1 class="page-title">义体改造</h1>
+        
+        <div class="cyberware-list">
+            <div class="cyberware-item">
+                <img src="b/a13.jpg.webp" alt="斯安威斯坦" class="cyberware-img">
+                <div class="cyberware-info">
+                    <h3 class="cyberware-name">斯安威斯坦（军用级）</h3>
+                    <p class="cyberware-risk">风险等级：高（精神负荷大）</p>
+                    <p>大卫母亲留下的军用级义体，能大幅提升使用者的速度，几乎达到时间停滞效果。是大卫早期最强的战斗依赖，但也对精神造成巨大负担。</p>
+                </div>
+            </div>
+            <div class="cyberware-item">
+                <img src="b/a17.jpg" alt="大猩猩手臂" class="cyberware-img">
+                <div class="cyberware-info">
+                    <h3 class="cyberware-name">大猩猩手臂</h3>
+                    <p class="cyberware-risk">风险等级：中（肉体改造）</p>
+                    <p>丽贝卡使用的强化义肢，拥有超强的力量和破坏力，可轻松撕裂敌人或障碍物，是近距离战斗的利器。</p>
+                </div>
+            </div>
+            <div class="cyberware-item">
+                <img src="b/a18.jpg" alt="强尼·银手手臂" class="cyberware-img">
+                <div class="cyberware-info">
+                    <h3 class="cyberware-name">强尼·银手手臂</h3>
+                    <p class="cyberware-risk">风险等级：极高（精神侵蚀）</p>
+                    <p>传奇摇滚小子强尼·银手的义体手臂，不仅拥有强大的战斗力，还可能对使用者的意识产生影响，是大卫后期的标志性义体。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 赛博朋克：边缘行者粉丝站 - 非官方站点</p>
+    </footer>
+</body>
+</html>

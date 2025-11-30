@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>夜之城 - 赛博朋克：边缘行者</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .district-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .district-card {
+            background: rgba(10, 10, 18, 0.6);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 200, 255, 0.3);
+        }
+        .district-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .district-info {
+            padding: 1.5rem;
+        }
+        .district-name {
+            color: #ff007f;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        @media (max-width: 768px) {
+            .district-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo clickable" onclick="window.location.href='index.html'">EDGERUNNERS</div>
+        <div><a class="clickable" onclick="window.location.href='index.html'">返回首页</a></div>
+    </nav>
+
+    <div class="page-container">
+        <div class="back-home clickable" onclick="window.location.href='index.html'">← 回到首页</div>
+        <h1 class="page-title">夜之城区域</h1>
+        
+        <div class="district-grid">
+            <div class="district-card">
+                <img src="b/a21.jpg" alt="沃森区" class="district-img">
+                <div class="district-info">
+                    <h3 class="district-name">沃森区</h3>
+                    <p>夜之城最古老的区域之一，充斥着帮派和黑诊所，大卫的母亲曾在此工作，也是大卫早期活动的主要区域。</p>
+                </div>
+            </div>
+            <div class="district-card">
+                <img src="b/a12.jpg.jpeg" alt="市政中心" class="district-img">
+                <div class="district-info">
+                    <h3 class="district-name">市政中心</h3>
+                    <p>夜之城的权力中心，高楼林立，荒坂塔等大企业总部所在地，与底层区域形成鲜明对比。</p>
+                </div>
+            </div>
+            <div class="district-card">
+                <img src="b/a21.jpg" alt="海伍德" class="district-img">
+                <div class="district-info">
+                    <h3 class="district-name">海伍德</h3>
+                    <p>以拉丁文化为主的平民区，充斥着街头帮派和小型企业，是许多边缘行者的藏身之处。</p>
+                </div>
+            </div>
+            <div class="district-card">
+                <img src="b/a22.jpg" alt="太平洲" class="district-img">
+                <div class="district-info">
+                    <h3 class="district-name">太平洲</h3>
+                    <p>被遗弃的豪华度假区，如今是帮派混战的法外之地，环境恶劣但充满机遇。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 赛博朋克：边缘行者粉丝站 - 非官方站点</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>剧情章节 - 赛博朋克：边缘行者</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .chapter-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .chapter-item {
+            background: rgba(10, 10, 18, 0.6);
+            border-left: 4px solid #ff007f;
+            padding: 1.5rem;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .chapter-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 0 20px rgba(0, 200, 255, 0.2);
+        }
+        .chapter-title {
+            font-size: 1.5rem;
+            color: #ffd700;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .chapter-list { width: 95%; }
+            .chapter-title { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo clickable" onclick="window.location.href='index.html'">EDGERUNNERS</div>
+        <div><a class="clickable" onclick="window.location.href='index.html'">返回首页</a></div>
+    </nav>
+
+    <div class="page-container">
+        <div class="back-home clickable" onclick="window.location.href='index.html'">← 回到首页</div>
+        <h1 class="page-title">剧情章节</h1>
+        
+        <div class="chapter-list">
+            <div class="chapter-item">
+                <h3 class="chapter-title">第一章：幸运之星</h3>
+                <p>大卫在荒坂学院受到排挤，母亲格洛丽亚遭遇车祸身亡，他发现了母亲留下的军用级义体“斯安威斯坦”。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第二章：像你这样的女孩</h3>
+                <p>大卫使用斯安威斯坦救下露西，两人相识并加入曼恩的边缘行者团队，开启了新的人生。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第三章：Smooth Criminal</h3>
+                <p>团队执行第一次任务，大卫展现出惊人的战斗天赋，但也引起了漩涡帮和荒坂集团的注意。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第四章：义体精神病</h3>
+                <p>曼恩的义体精神病越来越严重，团队面临解散危机，大卫逐渐成为团队的核心力量。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第五章：女孩们只想玩得开心</h3>
+                <p>团队执行高难度任务，皮拉不幸牺牲，丽贝卡悲痛欲绝，大卫与露西的感情进一步升温。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第六章：老实人</h3>
+                <p>曼恩彻底陷入义体精神病，最终选择自我了断，大卫正式接过领袖的担子，成为新的团队核心。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第七章：强尼·银手</h3>
+                <p>大卫获得强尼·银手的手臂，实力大增，成为夜之城的传奇人物，但也引起了荒坂的全力追杀。</p>
+            </div>
+            <div class="chapter-item">
+                <h3 class="chapter-title">第八章：夜之城传奇</h3>
+                <p>大卫为保护露西和底层人民，独自挑战荒坂集团，最终成为夜之城永恒的传奇。</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 赛博朋克：边缘行者粉丝站 - 非官方站点</p>
+    </footer>
+</body>
+</html>

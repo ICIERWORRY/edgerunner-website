@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>角色介绍 - 赛博朋克：边缘行者</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .character-card {
+            background: rgba(10, 10, 18, 0.6);
+            border: 1px solid rgba(0, 200, 255, 0.3);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .character-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(255, 0, 127, 0.2);
+        }
+        .character-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(255, 0, 127, 0.3);
+        }
+        .character-info {
+            padding: 1.5rem;
+        }
+        .character-name {
+            color: #ff007f;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .character-role {
+            color: #00c8ff;
+            margin-bottom: 1rem;
+        }
+        @media (max-width: 768px) {
+            .character-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo clickable" onclick="window.location.href='index.html'">EDGERUNNERS</div>
+        <div><a class="clickable" onclick="window.location.href='index.html'">返回首页</a></div>
+    </nav>
+
+    <div class="page-container">
+        <div class="back-home clickable" onclick="window.location.href='index.html'">← 回到首页</div>
+        <h1 class="page-title">主要角色</h1>
+        
+        <div class="character-grid">
+            <div class="character-card">
+                <img src="b/a2.jpg.jpg" alt="大卫·马丁内斯" class="character-img">
+                <div class="character-info">
+                    <h3 class="character-name">大卫·马丁内斯</h3>
+                    <p class="character-role">主角 / 边缘行者</p>
+                    <p>来自夜之城底层的男孩，拥有超强的义体适应性，从叛逆学生成长为夜之城传奇。</p>
+                </div>
+            </div>
+            <div class="character-card">
+                <img src="b/a9.jpg.jpeg" alt="露西" class="character-img">
+                <div class="character-info">
+                    <h3 class="character-name">露西</h3>
+                    <p class="character-role">女主角 / 网络行者</p>
+                    <p>顶尖的网络黑客，荒坂实验的逃兵，梦想登上月球，与大卫发展出深厚感情。</p>
+                </div>
+            </div>
+            <div class="character-card">
+                <img src="b/a4.jpg.webp" alt="丽贝卡" class="character-img">
+                <div class="character-info">
+                    <h3 class="character-name">丽贝卡</h3>
+                    <p class="character-role">团队成员 / 枪手</p>
+                    <p>性格火爆的枪手，身材娇小但火力惊人，对大卫抱有好感，是团队的气氛担当。</p>
+                </div>
+            </div>
+            <div class="character-card">
+                <img src="b/a5.jpg.jpg" alt="曼恩" class="character-img">
+                <div class="character-info">
+                    <h3 class="character-name">曼恩</h3>
+                    <p class="character-role">团队领袖</p>
+                    <p>边缘行者团队的领袖，经验丰富但深受义体精神病困扰，是大卫的引路人和榜样。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 赛博朋克：边缘行者粉丝站 - 非官方站点</p>
+    </footer>
+</body>
+</html>
